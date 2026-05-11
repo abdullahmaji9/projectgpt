@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  animation: bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(20deg); }
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  width: 70%;
+  color: #fff;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.special-btn {
+  background: #ff4d6d;
+  color: white;
+}
+
+/* Floating Hearts + Sparkles */
+body::before,
+body::after {
+  content: "💖 ✨ 💖 ✨ 💖 ✨ 💖 ✨";
+  position: absolute;
+  width: 100%;
+  animation: float 10s linear infinite;
+  font-size: 20px;
+  opacity: 0.3;
+}
+
+body::after {
+  top: 80%;
+  animation-duration: 12s;
+}
+
+@keyframes float {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(-100%); }
+}
